@@ -1,0 +1,926 @@
+(.venv) PS C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI> python tests/test_general_rag.py --eval --rebuild
+🔄 Forzando reconstrucción de base de datos...
+
+================================================================================
+ EVALUACIÓN COMPLETA DEL SISTEMA RAG
+================================================================================
+
+================================================================================
+ CONFIGURACIÓN DEL SISTEMA RAG MEJORADO
+================================================================================
+
+🔄 ¿Deseas reconstruir la base de datos? (y/N): y
+🗑️  Eliminando base de datos anterior...
+🔨 Construyendo base de datos vectorial...
+
+--- Configurando Base de Datos Vectorial Mejorada ---
+Cargando documentos desde: C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\data
+Cargando PDF: 1. Contrato N° 12000216 firmadoBAC.pdf
+Cargando PDF: Contrato Servicio Geológico Colombiano.pdf
+Total de documentos cargados: 42
+Aplicando estrategia de chunking mejorada con detección de estructura...
+Total de chunks creados: 953
+Base de datos vectorial mejorada creada con 953 chunks.
+✅ Base de datos creada en 16.99 segundos
+⚙️  Configurando cadena RAG...
+
+--- Configurando Sistema RAG Mejorado ---
+Configurando reranker: cross-encoder/ms-marco-MiniLM-L-6-v2
+Reranker configurado exitosamente
+Sistema RAG mejorado configurado exitosamente.
+
+--------------------------------------------------------------------------------
+ ESTADÍSTICAS DEL SISTEMA
+--------------------------------------------------------------------------------
+📊 Total de chunks: 953
+📁 Total de archivos: 2
+📄 Tipos de archivo: {'pdf': 953}
+🔀 Reranker disponible: ✅
+
+📋 Archivos procesados:
+   • 1. Contrato N° 12000216 firmadoBAC.pdf: 633 chunks
+   • Contrato Servicio Geológico Colombiano.pdf: 320 chunks
+
+✅ Todos los documentos esperados fueron procesados correctamente
+
+🧪 Ejecutando 16 preguntas de evaluación...
+📋 Categorías de prueba:
+   • Banco Agrario: 5 preguntas
+   • Comparativa: 4 preguntas
+   • Desafío: 2 preguntas
+   • Servicio Geológico: 5 preguntas
+
+====================================================================================================
+🔍 PRUEBA 1/16 - Banco Agrario - Objeto
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el objeto específico del contrato del Banco Agrario?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el objeto específico del contrato del Banco Agrario?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 38 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El objeto específico del contrato del Banco Agrario es la "Prestación de los servicios profesionales
+para brindar acompañamiento técnico para la formulación de conceptos técnicos sobre el diseño y el
+plan de transición del contrato de servicios" (Fragmento 6).  Este acompañamiento técnico se enfoca
+en el contrato que el Banco firme para la provisión de servicios de conectividad y seguridad
+informática. Las actividades específicas incluyen:  *   **Revisión y valoración de documentos**:
+Realizar una inspección técnica al documento que el contratista de los servicios de conectividad y
+seguridad perimetral (SCSP) entregue al BANCO como plan de transición entre la solución actual y la
+solución a implementar (Fragmento 5). *   **Formulación de conceptos técnicos**: Generar conceptos
+técnicos relacionados con el plan de transición hacia la solución que presente el contratista al que
+se le adjudicó el contrato de conectividad y seguridad informática (Fragmento 5). *   **Elaboración
+de conceptos de valoración**: Producir un concepto técnico del plan de transición, que es un
+documento que valora el plan presentado por el contratista seleccionado para los servicios de
+conectividad y seguridad perimetral, considerando los requerimientos del contrato y las obligaciones
+del contratista (Fragmento 5). *   **Acompañamiento general**: Realizar un acompañamiento al BANCO
+respecto del contrato para la provisión de los servicios de conectividad y seguridad informática,
+específicamente en la revisión del plan de transición y del diseño de la solución presentados por el
+contratista de los servicios de conectividad y seguridad perimetral (Fragmento 9).
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.12, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.15, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.18, adaptive)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.21, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 1
+   • Tiempo de respuesta: 12.03s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 0.0%
+   • Puntuación de calidad: 0.40/1.0
+   • Palabras clave faltantes: apoyo, migración, virtualización, infraestructura
+
+🎯 RESULTADO: ❌ NECESITA MEJORA
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 2/16 - Banco Agrario - Representante
+Dificultad: EASY
+====================================================================================================
+❓ PREGUNTA: ¿Quién es el representante legal del Banco Agrario en este contrato?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Quién es el representante legal del Banco Agrario en este contrato?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 27 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El representante legal del Banco Agrario de Colombia S.A. en este contrato es **LUIS IGNACIO SUÁREZ
+SANTAMARÍA**, quien ostenta el cargo de Vicepresidente de Tecnología e Innovación.  Esta información
+se encuentra en el Fragmento 1 [HIGH PRIORITY - TABULAR], donde se detallan las "CLÁUSULAS
+PARTICULARES" del Contrato N° 12000216.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.1, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.15, tabular)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   5. Contrato Servicio Geológico Colombiano.pdf (p.20, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 5.59s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 100.0%
+   • Puntuación de calidad: 1.00/1.0
+   • Palabras clave encontradas: Luis Ignacio, Suárez, representante legal
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 3/16 - Banco Agrario - Valor
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el valor total del contrato con el Banco Agrario?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el valor total del contrato con el Banco Agrario?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 31 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El valor total del contrato con el Banco Agrario es de **CIENTO CUARENTA MILLONES DE PESOS
+($140’000.000,oo) SIN INCLUIR IVA**.  Esta información se encuentra explícitamente en los fragmentos
+de alta prioridad: *   **FRAGMENTO 1 [HIGH PRIORITY - DEFINITION]**: "VALOR CIENTO CUARENTA MILLONES
+DE PESOS ($140’000.000,oo) SIN INCLUIR IVA" *   **FRAGMENTO 2 [HIGH PRIORITY - STRUCTURED]**: "VALOR
+CIENTO CUARENTA MILLONES DE PESOS ($140’000.000,oo) SIN INCLUIR IVA"  Ambos fragmentos provienen del
+documento "1. Contrato N° 12000216 firmadoBAC.pdf", que es el contrato celebrado entre el Banco
+Agrario de Colombia S.A. y la Universidad de Los Andes, como se confirma en el Fragmento 3 y 9.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.1, definition)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.1, adaptive)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.3, tabular)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.3, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 8.54s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 100.0%
+   • Puntuación de calidad: 1.00/1.0
+   • Palabras clave encontradas: 140, millones, ciento cuarenta, pesos
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 4/16 - Banco Agrario - Plazo
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el plazo de ejecución del contrato del Banco Agrario?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el plazo de ejecución del contrato del Banco Agrario?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 27 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El plazo de ejecución del Contrato N° 12000216, celebrado entre el Banco Agrario de Colombia S.A. y
+la Universidad de Los Andes, es de **3 meses contados a partir de la firma del acta de inicio**
+(Fuente: 1. Contrato N° 12000216 firmadoBAC.pdf, página 2, structured).  Adicionalmente, el contrato
+contempla la posibilidad de modificación de este plazo: *   El plazo para la ejecución del contrato
+**podrá suspenderse** (Fuente: 1. Contrato N° 12000216 firmadoBAC.pdf, página 8, tabular). *   El
+CONTRATISTA se obliga a obtener la **ampliación de la vigencia de la garantía en caso de suspensión
+de los términos de ejecución del contrato o de prórroga del plazo de ejecución** (Fuente: 1.
+Contrato N° 12000216 firmadoBAC.pdf, página 10, tabular).
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.10, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.8, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.14, tabular)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.19, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.12, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 10.67s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: plazo, meses, ejecución
+   • Palabras clave faltantes: duración
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 5/16 - Banco Agrario - Garantías
+Dificultad: HARD
+====================================================================================================
+❓ PREGUNTA: ¿Qué garantías debe presentar el contratista en el contrato del Banco Agrario?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Qué garantías debe presentar el contratista en el contrato del Banco Agrario?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 17 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El Contratista debe presentar al Banco Agrario de Colombia S.A. las siguientes garantías para
+respaldar el cumplimiento del contrato, de acuerdo con los términos establecidos por el Banco en las
+condiciones generales y particulares del proceso de selección, así como lo estipulado en el Programa
+de Mitigación de Riesgos en la contratación adoptado por el Banco:  1.  **Cumplimiento del
+contrato**:     *   **Valor**: 20% del valor del contrato, incluido IVA.     *   **Vigencia**:
+Durante el término de duración del contrato y 4 meses adicionales.  2.  **Calidad del servicio**:
+*   **Valor**: 20% del valor del contrato, incluido IVA.     *   **Vigencia**: Durante el término de
+duración del contrato y 4 meses adicionales.  3.  **Pago de salarios y prestaciones sociales, e
+indemnizaciones**:     *   **Valor**: 10% del valor del contrato, incluido IVA.     *
+**Vigencia**: Durante el término de duración del contrato y 3 años adicionales.  **Condiciones
+Adicionales y Generales de las Garantías:**  *   **Beneficiario, Tomador y Asegurado**: En todos los
+casos, deberá designarse al Banco Agrario de Colombia S.A. *   **Requisito Previo**: La garantía
+debe presentarse, ser revisada y/o aprobada como requisito previo para el inicio de la ejecución del
+contrato. *   **Mantenimiento de Vigencia**: Deberá mantenerse vigente hasta la liquidación del
+contrato. *   **Ampliaciones**:     *   El Contratista se obliga a obtener la ampliación de la
+vigencia de la garantía en caso de suspensión de los términos de ejecución del contrato o de
+prórroga del plazo de ejecución.     *   En caso de adicionarse el contrato en valor, deberá obtener
+la respectiva ampliación de la garantía en su valor asegurado. *   **Presentación**: La garantía
+deberá ser enviada al BANCO en original, acompañada del comprobante original de pago de la prima
+correspondiente, en caso de que aplique. *   **Responsabilidad del Contratista**: El Contratista se
+hará responsable civil y penalmente por la veracidad de los documentos requeridos para la
+constitución de la póliza y se obligará a indemnizar al BANCO por cualquier perjuicio derivado de su
+presentación. *   **Pago de Primas por el Banco**: En caso de que el Contratista no atienda
+oportunamente el pago de primas, comisiones o valores semejantes para la renovación o mantenimiento
+de la garantía, el BANCO podrá proceder con dicho pago. *   **Referencia Externa**: Para las
+condiciones y términos específicos que regirán las garantías exigidas según la naturaleza, duración
+o complejidad del contrato asegurado, deberá tenerse en cuenta el clausulado del Programa de
+Mitigación de Riesgos en la contratación adoptado por el BANCO, disponible en su página web
+www.bancoagrario.gov.co.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.10, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, definition)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.10, adaptive)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 1
+   • Tiempo de respuesta: 15.94s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: garantía, cumplimiento, calidad
+   • Palabras clave faltantes: anticipo
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 6/16 - Servicio Geológico - Objeto
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el objeto del contrato con el Servicio Geológico Colombiano?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el objeto del contrato con el Servicio Geológico Colombiano?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 40 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El objeto del contrato con el Servicio Geológico Colombiano (SGC) es el siguiente:  **CLÁUSULA
+PRIMERA: OBJETO.** LA UNIVERSIDAD se compromete con el SGC a desarrollar las Fases I y II del
+proyecto de innovación que le permita al SGC incorporar, apropiar y adaptar tecnologías de
+información y comunicaciones, a fin de que la entidad fortalezca su capacidad para la gestión de
+información geocientífica, en un marco de arquitectura empresarial.  **ALCANCE:** Aunque el proyecto
+se desarrollará en tres fases, el presente contrato únicamente se refiere a la ejecución de las
+Fases I y II.  Como producto final de todas las actividades desarrolladas, se obtendrán una serie de
+informes sobre la arquitectura del sistema para la gestión de información geocientífica del SGC. Los
+entregables previstos para la Fase I incluyen:  *   **Documento de Plan de calidad del Proyecto:**
+Detallando fases del proyecto, alcance, responsabilidades y funciones, administración y control de
+documentación, comunicación, cronogramas y puntos de control. *   **Documento de diagnóstico
+situación actual:** Incluyendo la situación actual en los diferentes dominios del proyecto (negocio,
+sistemas de datos, tecnología informática, comunicaciones, y análisis y proyección de proyectos), de
+conformidad con la propuesta.  Adicionalmente, algunas de las actividades que se podrían ejecutar
+dentro de las fases cubiertas por el contrato incluyen la emisión de conceptos técnicos de LA
+UNIVERSIDAD sobre las propuestas que actualmente tiene el SGC para mejoramiento de infraestructura
+tecnológica, o sobre otros asuntos técnicos relacionados con el sistema de información geocientífica
+o con su arquitectura, así como el mejoramiento de algunos procesos misionales que permitan al SGC
+afrontar los cambios requeridos a corto plazo a raíz de las nuevas funciones que asume.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.9, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.1, tabular)
+   3. Contrato Servicio Geológico Colombiano.pdf (p.18, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.1, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.15, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 14.60s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 50.0%
+   • Puntuación de calidad: 0.30/1.0
+   • Palabras clave encontradas: infraestructura, tecnología
+   • Palabras clave faltantes: consultoría, migración
+
+🎯 RESULTADO: ❌ NECESITA MEJORA
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 7/16 - Servicio Geológico - Representante
+Dificultad: EASY
+====================================================================================================
+❓ PREGUNTA: ¿Quién es el representante legal del Servicio Geológico Colombiano?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Quién es el representante legal del Servicio Geológico Colombiano?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 29 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El representante legal del Servicio Geológico Colombiano (SGC) es **OSCAR ELADIO PAREDES ZAPATA**,
+quien actúa en su condición de Director General.  Esta información se extrae del Fragmento 1 [HIGH
+PRIORITY - TABULAR], donde se indica que el SERVICIO GEOLÓGICO COLOMBIANO (SGC) está "representada
+en este acto por OSCAR ELADIO PAREDES ZAPATA, identificado con la cédula de ciudadania
+No.19.222.410, en su condición de Director General nombrado mediante Decreto número 4133 del 3 de
+noviembre de 2011 del Ministerio de Minas y Energía, debidamente posesionado mediante Acta No.
+000063 del 9 de noviembre de 2011".  El Fragmento 3 [HIGH PRIORITY - TABULAR] refuerza esta
+información al mostrar la firma de "OSCAR ELADIO PAREDES ZAPATA Director General SERVICIO GEOLOGICO
+COLOMBIANO".
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.1, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.18, tabular)
+   3. Contrato Servicio Geológico Colombiano.pdf (p.20, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.20, tabular)
+   5. Contrato Servicio Geológico Colombiano.pdf (p.16, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 8.97s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 100.0%
+   • Puntuación de calidad: 1.00/1.0
+   • Palabras clave encontradas: Oscar Eladio, Paredes, representante legal
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 8/16 - Servicio Geológico - Valor
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el valor del contrato con el Servicio Geológico Colombiano?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el valor del contrato con el Servicio Geológico Colombiano?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 31 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El valor total del Contrato N° 474 de 2013, celebrado entre el SERVICIO GEOLÓGICO COLOMBIANO (SGC) y
+la UNIVERSIDAD DE LOS ANDES, asciende a **$2.885.417.076** (Dos mil ochocientos ochenta y cinco
+millones cuatrocientos diecisiete mil setenta y seis pesos).  Adicionalmente, se especifica que no
+se requiere incluir el IVA al valor de este contrato. Una parte de dicho valor se encuentra
+discriminada como la suma de **MIL QUINIENTOS NOVENTA Y SEIS MILLONES OCHOCIENTOS SETENTA Y OCHO MIL
+OCHOCIENTOS SETENTA Y TRES** ($1.596.878.873).
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.1, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.9, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.3, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.9, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.1, adaptive)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 10.63s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: valor, millones, pesos
+   • Palabras clave faltantes: monto
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 9/16 - Servicio Geológico - Plazo
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Cuál es el plazo de ejecución del contrato con el Servicio Geológico?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuál es el plazo de ejecución del contrato con el Servicio Geológico?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 26 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El plazo de ejecución del contrato con el Servicio Geológico Colombiano es de **diecisiete (17)
+meses**, sin que pueda superar el **31 de diciembre de 2014**.  Este plazo se contará a partir de la
+suscripción del acta de inicio, previo cumplimiento de los requisitos de perfeccionamiento y
+ejecución.  El plazo de ejecución se encuentra discriminado de la siguiente manera por fases: *
+**Fase I**: tendrá una duración de diez (10) meses. *   **Fase II**: tendrá una duración de quince
+(15) meses, y se podrá iniciar a partir del segundo mes de actividades.  Adicionalmente, el contrato
+se mantendrá vigente durante su término de ejecución y cuatro (4) meses más. El plazo de ejecución
+podrá ser modificado de común acuerdo entre las partes.  **Fuentes:** *   Fragmento 3 [HIGH PRIORITY
+- TABULAR] - CLÁUSULA QUINTA: PLAZO DE EJECUCION DEL CONTRATO Y VIGENCIA. *   Fragmento 8 [MEDIUM
+PRIORITY - STRUCTURED] - PLAZO DE EJECUCION DEL CONTRATO Y VIGENCIA.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.9, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   3. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.8, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 8.37s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: plazo, meses, duración
+   • Palabras clave faltantes: tiempo
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 10/16 - Servicio Geológico - Actividades
+Dificultad: HARD
+====================================================================================================
+❓ PREGUNTA: ¿Qué actividades específicas debe realizar el contratista para el Servicio Geológico?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Qué actividades específicas debe realizar el contratista para el Servicio Geológico?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 17 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+El contratista para el Servicio Geológico Colombiano (SGC) debe realizar actividades específicas
+centradas en la arquitectura del sistema de gestión de información geocientífica y el mejoramiento
+de sus procesos misionales.  Según el **FRAGMENTO 1 [HIGH PRIORITY - TABULAR]**, las actividades
+deben estar circunscritas a temas derivados de la arquitectura del sistema de gestión de información
+geocientífica. Algunas de las actividades que se podrían ejecutar dentro de esta fase son:  *
+**Emisión de conceptos técnicos**: LA UNIVERSIDAD (el contratista) debe emitir conceptos técnicos
+sobre las propuestas que actualmente tiene el SGC para el mejoramiento de su infraestructura
+tecnológica, o sobre otros asuntos técnicos relacionados con el sistema de información geocientífica
+o con su arquitectura. *   **Mejoramiento de procesos misionales**: Se contempla el mejoramiento de
+algunos procesos misionales que permitan al SGC afrontar los cambios que se requieran a corto plazo
+a raíz de las nuevas funciones que asume.  Para cada actividad que se desarrolle, debe existir un
+documento preparado por LA UNIVERSIDAD y aprobado por el SGC que incluya el alcance de la actividad,
+duración, entregables, costos y forma de pago.  Como producto final de todas las actividades
+desarrolladas, se obtendrán una serie de informes sobre la arquitectura del sistema para la gestión
+de información geocientífica del SGC, según el **FRAGMENTO 4 [HIGH PRIORITY - TABULAR]**. Los
+entregables previstos para la Fase I son:  *   **Documento de Plan de calidad del Proyecto**: Este
+documento debe detallar las fases del proyecto, alcance, responsabilidades y funciones,
+administración y control de documentación, comunicación, cronogramas y puntos de control. *
+**Documento de diagnóstico situación actual**: Este documento debe incluir la situación actual en
+los diferentes dominios del proyecto: negocio, sistemas de datos, tecnología informática,
+comunicaciones, y análisis y proyección de proyectos, de conformidad con la propuesta.  Estas
+actividades se enmarcan dentro de las "actividades científicas y tecnológicas" que el Servicio
+Geológico Colombiano regula para sus contratos directos, como se menciona en el **FRAGMENTO 7
+[MEDIUM PRIORITY - STRUCTURED]**.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.16, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, definition)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.18, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 14.36s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 25.0%
+   • Puntuación de calidad: 0.55/1.0
+   • Palabras clave encontradas: actividades
+   • Palabras clave faltantes: servicios, consultoría, migración
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 11/16 - Comparativa - Valores
+Dificultad: HARD
+====================================================================================================
+❓ PREGUNTA: ¿Cuáles son los valores de ambos contratos y cuál es la diferencia entre ellos?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuáles son los valores de ambos contratos y cuál es la diferencia entre ellos?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 24 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Basándome en el contexto proporcionado, la información sobre los valores de los contratos es la
+siguiente:  1.  **Para el Contrato N° 12000216 firmadoBAC.pdf:**     El valor total de este contrato
+no se especifica directamente en los fragmentos proporcionados. Se mencionan porcentajes del "valor
+del contrato incluido IVA" para garantías (20% para cumplimiento y calidad del servicio, 10% para
+salarios y prestaciones sociales, según Fragmento 1 y 8), pero no se indica la suma total.  2.
+**Para el Contrato Servicio Geológico Colombiano.pdf:**     Existen dos valores mencionados en los
+fragmentos, con diferentes condiciones:     *   Según el **Fragmento 2 [HIGH PRIORITY - TABULAR]**,
+se establece que "no se requiere incluir el IVA al valor del presente contrato", y dicho valor se
+discrimina como la suma de **MIL QUINIENTOS NOVENTA Y SEIS MILLONES OCHOCIENTOS SETENTA Y OCHO MIL
+OCHOCIENTOS SETENTA Y TRES ($1,596,878,873)**.     *   Por otro lado, el **Fragmento 7 [MEDIUM
+PRIORITY - STRUCTURED]** indica que "el valor del presente contrato se fija en la suma de DOS MIL
+OCHOCIENTOS OCHENTA Y CINCO MILLONES CUATROCIENTOS DIECISIETE MIL SETENTA Y SEIS PESOS MICTE
+(**$2.885.417.076**), incluidos los impuestos a que haya lugar".  **Diferencia entre ellos:**  Dado
+que el valor total del "Contrato N° 12000216 firmadoBAC.pdf" no se encuentra explícitamente en los
+fragmentos, no es posible calcular una diferencia entre ambos contratos.  Sin embargo, podemos
+calcular la diferencia entre los dos valores mencionados para el "Contrato Servicio Geológico
+Colombiano.pdf":  $2,885,417,076 (incluidos impuestos) - $1,596,878,873 (sin IVA) =
+**$1,288,538,203**  Esta diferencia de **$1,288,538,203** representa la cantidad correspondiente a
+los "impuestos a que haya lugar" que se incluyen en el valor mayor del contrato, según lo indicado
+en el Fragmento 7, en contraste con el valor sin IVA mencionado en el Fragmento 2.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.3, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.9, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, adaptive)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, definition)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 17.92s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.45/1.0
+   • Palabras clave encontradas: servicio geológico, millones, diferencia
+   • Palabras clave faltantes: banco agrario
+
+🎯 RESULTADO: ❌ NECESITA MEJORA
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 12/16 - Comparativa - Entidades
+Dificultad: EASY
+====================================================================================================
+❓ PREGUNTA: ¿Qué entidades contratantes aparecen en los documentos?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Qué entidades contratantes aparecen en los documentos?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 18 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Las entidades contratantes que aparecen en los documentos son:  *   **BANCO**: Mencionada en el
+Fragmento 2 como una de las partes que suscribe documentos y a favor de la cual el CONTRATISTA
+otorga garantías. También se indica que el CONTRATISTA debe reportar sugerencias al BANCO. *
+**CONTRATISTA**: Mencionada en el Fragmento 2 como la otra parte del contrato, responsable de la
+ejecución del objeto y alcance del mismo, y de reportar al BANCO. También se menciona en el
+Fragmento 5 en relación con la demostración de valores a título de anticipo. *   **Servicio
+Geológico Colombiano**: Mencionada en el Fragmento 8 en relación con su Manual de contratación y la
+regulación de contratos directos para actividades científicas y tecnológicas. *   **Departamento
+Administrativo de Ciencia, Tecnología e Innovación -Colciencias-**: Mencionada en el Fragmento 3
+como la entidad que dicta guías o criterios de orientación relativos a proyectos de ciencia,
+tecnología e innovación.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, definition)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.4, tabular)
+   3. Contrato Servicio Geológico Colombiano.pdf (p.7, tabular)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, adaptive)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.9, definition)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 4.09s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 33.3%
+   • Puntuación de calidad: 0.60/1.0
+   • Palabras clave encontradas: servicio geológico
+   • Palabras clave faltantes: banco agrario, universidad de los andes
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 13/16 - Comparativa - Objetos
+Dificultad: HARD
+====================================================================================================
+❓ PREGUNTA: ¿Cuáles son las diferencias en los objetos contractuales de ambos contratos?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Cuáles son las diferencias en los objetos contractuales de ambos contratos?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 30 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Para identificar las diferencias en los objetos contractuales de ambos documentos, se analizarán las
+definiciones y el contexto proporcionado para cada uno:  **1. Objeto Contractual del "Contrato N°
+12000216 firmadoBAC.pdf":**  Según el **FRAGMENTO 6 [HIGH PRIORITY - DEFINITION]**, el objeto de
+este contrato es la: "**Prestación de los servicios profesionales para brindar acompañamiento
+técnico para la formulación de conceptos técnicos sobre el diseño y el plan de transición del
+contrato de servicios**".  Este objeto se refiere a un servicio profesional específico de
+consultoría y acompañamiento técnico, enfocado en la formulación de conceptos técnicos relacionados
+con el diseño y la transición de otro contrato de servicios.  **2. Objeto Contractual del "Contrato
+Servicio Geológico Colombiano.pdf":**  Este documento no presenta una cláusula de "OBJETO" directa y
+explícita para un contrato específico, sino que describe el marco y los criterios bajo los cuales el
+Servicio Geológico Colombiano (SGC) define sus objetos contractuales.  Según el **FRAGMENTO 4 [HIGH
+PRIORITY - TABULAR]** y el **FRAGMENTO 3 [HIGH PRIORITY - TABULAR]**, el SGC aplica las definiciones
+de actividades científicas y tecnológicas contenidas en el artículo 2 del Decreto Ley 591 de 1991.
+En cada caso, el objeto contractual debe ajustarse a estas definiciones, pudiendo servirse de
+criterios auxiliares de interpretación que surjan de: *   Definiciones de modalidades específicas de
+contratos de fomento de actividades científicas y tecnológicas reguladas en el Decreto Ley 591 de
+1991 (incluyendo artículos derogados por la Ley 80 de 1993). *   Guías o criterios de orientación
+relativas a proyectos de ciencia, tecnología e innovación dictadas por el Departamento
+Administrativo de Ciencia, Tecnología e Innovación -Colciencias- (ej. Guía No. 2 de Programas y
+Proyectos de Ciencia, Tecnología e Innovación del 3 de agosto de 2012).  El **FRAGMENTO 4 [HIGH
+PRIORITY - TABULAR]** también especifica que la tipología de proyectos puede incluir "proyectos de
+innovación organizacionales" relacionados con la implementación de nuevos métodos organizacionales
+en las prácticas de negocio, así como nuevos métodos para organizar rutinas y procedimientos de
+trabajo, tomando como base los manuales de Frascati y Oslo de la OCDE.  **Diferencias en los Objetos
+Contractuales:**  Las principales diferencias radican en la naturaleza y el alcance de las
+actividades:  *   **Contrato N° 12000216 firmadoBAC.pdf:** Su objeto es la **prestación de servicios
+profesionales de acompañamiento técnico y formulación de conceptos técnicos** para el diseño y plan
+de transición de un contrato de servicios. Es un servicio de consultoría muy específico y acotado a
+un proceso contractual.  *   **Contrato Servicio Geológico Colombiano.pdf:** Los objetos
+contractuales del SGC se enmarcan en el ámbito de las **actividades científicas, tecnológicas y de
+innovación**, definidas por el Decreto Ley 591 de 1991 y otras normativas y guías de Colciencias.
+Esto incluye, pero no se limita a, proyectos de innovación organizacional. El enfoque es más amplio
+y se centra en el fomento y desarrollo de la ciencia, tecnología e innovación.  En resumen, mientras
+el primer contrato se centra en un servicio de consultoría técnica para la gestión de un contrato,
+el segundo (o los contratos del SGC) se orienta a la ejecución de actividades de investigación,
+desarrollo e innovación bajo un marco legal y conceptual específico para la ciencia y tecnología.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.18, adaptive)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.18, definition)
+   3. Contrato Servicio Geológico Colombiano.pdf (p.7, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.7, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.16, definition)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 16.28s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 25.0%
+   • Puntuación de calidad: 0.55/1.0
+   • Palabras clave encontradas: consultoría
+   • Palabras clave faltantes: migración, infraestructura, apoyo
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 14/16 - Comparativa - Plazos
+Dificultad: MEDIUM
+====================================================================================================
+❓ PREGUNTA: ¿Los plazos de ejecución de ambos contratos son iguales o diferentes?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Los plazos de ejecución de ambos contratos son iguales o diferentes?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 14 -> 10 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Para determinar si los plazos de ejecución de ambos contratos son iguales o diferentes, se analiza
+la información proporcionada para cada uno:  **1. Para el "Contrato Servicio Geológico
+Colombiano.pdf":** Según la **CLÁUSULA QUINTA: PLAZO DE EJECUCION DEL CONTRATO Y VIGENCIA**
+(Fragmento 4 [HIGH PRIORITY - TABULAR] y Fragmento 8 [MEDIUM PRIORITY - STRUCTURED]), el plazo de
+ejecución de este contrato es de **diecisiete (17) meses**, sin que pueda superar el **31 de
+diciembre de 2014**. Este plazo se contará a partir de la suscripción del acta de inicio, previo
+cumplimiento de los requisitos de perfeccionamiento y ejecución. Adicionalmente, el plazo se
+encuentra discriminado de la siguiente manera (Fragmento 4 y Fragmento 9 [MEDIUM PRIORITY -
+STRUCTURED]): *   **Fase I:** diez (10) meses. *   **Fase II:** quince (15) meses, y se podrá
+iniciar a partir del segundo mes de actividades.  **2. Para el "1. Contrato N° 12000216
+firmadoBAC.pdf":** Los fragmentos proporcionados para este contrato (Fragmento 3 [HIGH PRIORITY -
+TABULAR], Fragmento 5 [HIGH PRIORITY - STRUCTURED], Fragmento 6 [HIGH PRIORITY - TABULAR], Fragmento
+10 [MEDIUM PRIORITY - STRUCTURED]) discuten aspectos como la suspensión del plazo de ejecución
+(CLÁUSULA OCTAVA: SUSPENSIÓN) y la vigencia general del contrato o las garantías, pero **no
+especifican el plazo de ejecución inicial o total** en meses o una fecha de finalización concreta.
+**Conclusión:** El plazo de ejecución del "Contrato Servicio Geológico Colombiano.pdf" está
+claramente definido como diecisiete (17) meses, con una fecha límite del 31 de diciembre de 2014.
+Sin embargo, la información proporcionada para el "1. Contrato N° 12000216 firmadoBAC.pdf" **no
+incluye el plazo de ejecución específico** de dicho contrato. Por lo tanto, con la información
+disponible, **no es posible determinar si los plazos de ejecución de ambos contratos son iguales o
+diferentes**, ya que el plazo del segundo contrato no ha sido especificado en los fragmentos.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (10 chunks de 10 encontrados):
+   1. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   2. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.8, tabular)
+   4. Contrato Servicio Geológico Colombiano.pdf (p.11, tabular)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.7, adaptive)
+   ... y 5 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 7.56s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: plazo, meses, ambos contratos
+   • Palabras clave faltantes: duración
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 15/16 - Desafío - Penalidades
+Dificultad: VERY_HARD
+====================================================================================================
+❓ PREGUNTA: ¿Existen cláusulas de penalidades en alguno de los contratos?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Existen cláusulas de penalidades en alguno de los contratos?'
+C:\Users\julia\Desktop\Trabajo\Universidad\Facultad\MISW-IAGen\CIFI\.venv\Lib\site-packages\torch\nn\modules\module.py:1762: FutureWarning: `encoder_attention_mask` is deprecated and will be removed in version 4.55.0 for `BertSdpaSelfAttention.forward`.
+  return forward_call(*args, **kwargs)
+Reranking con prioridad completado: 8 -> 5 documentos
+  - Alta prioridad: 1
+  - Media prioridad: 4
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Sí, existen cláusulas de penalidades en el contrato.  Según la **DÉCIMA CUARTA.- CLÁUSULA PENAL**
+del Contrato N° 12000216 firmadoBAC.pdf (página 11, fragmentos 1, 2 y 3), se establece lo siguiente:
+*   **Condición de Aplicación**: En caso de incumplimiento por parte del CONTRATISTA del objeto del
+contrato. *   **Naturaleza**: Se pacta a título de estimación anticipada y parcial de perjuicios. *
+**Monto**: Equivalente al veinte por ciento (20%) del valor total del contrato. *   **Pago**: Esta
+suma será pagada por el CONTRATISTA al BANCO.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (5 chunks de 5 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.11, tabular)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.11, adaptive)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.11, adaptive)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.13, adaptive)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.11, adaptive)
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 1
+   • Tiempo de respuesta: 7.13s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 50.0%
+   • Puntuación de calidad: 0.70/1.0
+   • Palabras clave encontradas: penalidades, incumplimiento
+   • Palabras clave faltantes: multas, sanciones
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+⏳ Presiona Enter para continuar (o 'q' para salir):
+
+====================================================================================================
+🔍 PRUEBA 16/16 - Desafío - Entregables
+Dificultad: VERY_HARD
+====================================================================================================
+❓ PREGUNTA: ¿Qué documentos técnicos se deben entregar según los contratos?
+----------------------------------------------------------------------------------------------------
+
+Procesando: '¿Qué documentos técnicos se deben entregar según los contratos?'
+Reranking con prioridad completado: 8 -> 8 documentos
+  - Alta prioridad: 6
+  - Media prioridad: 2
+  - Baja prioridad: 0
+💬 RESPUESTA:
+Según los contratos proporcionados, los documentos técnicos que se deben entregar o que serán objeto
+de inspección son los siguientes:  **Para el Contrato N° 12000216 firmadoBAC.pdf:**  Los documentos
+que serán inspeccionados dentro del alcance de este contrato son: *   **Diseño de la solución** que
+presente el contratista al que se le adjudicó el contrato de conectividad y seguridad informática. *
+**Plan de transición** hacia la solución que presente el contratista al que se le adjudicó el
+contrato de conectividad y seguridad informática.  Estos documentos son los "entregables" que el
+CONTRATISTA presenta. Un "concepto técnico" es un documento que se genera a partir de la inspección
+de estos entregables, presentando las conclusiones del equipo de inspección sobre si el entregable
+cumple con las especificaciones acordadas y los criterios de aceptación establecidos en el
+alistamiento, a la luz de los requerimientos del contrato de conectividad y seguridad perimetral.
+**Para el Contrato Servicio Geológico Colombiano.pdf:**  Dentro de los entregables de una fase
+específica, se incluyen: *   **Documento de Plan de calidad del Proyecto**: que abarca fases del
+proyecto, alcance, responsabilidades y funciones, administración y control de documentación,
+comunicación, cronogramas y puntos de control. *   **Documento de diagnóstico situación actual**.
+----------------------------------------------------------------------------------------------------
+📚 FUENTES (8 chunks de 8 encontrados):
+   1. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, adaptive)
+   2. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, definition)
+   3. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, definition)
+   4. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, adaptive)
+   5. 1. Contrato N° 12000216 firmadoBAC.pdf (p.20, adaptive)
+   ... y 3 chunks más
+
+📊 MÉTRICAS:
+   • Archivos utilizados: 2
+   • Tiempo de respuesta: 10.74s
+   • Reranker usado: ✅
+   • Cobertura de palabras clave: 75.0%
+   • Puntuación de calidad: 0.85/1.0
+   • Palabras clave encontradas: entregables, documentos, técnicos
+   • Palabras clave faltantes: informes
+
+🎯 RESULTADO: ✅ EXITOSO
+====================================================================================================
+
+================================================================================
+ REPORTE FINAL DE EVALUACIÓN
+================================================================================
+📊 RESUMEN GENERAL:
+   • Total de pruebas: 16
+   • Exitosas: 13 (81.2%)
+   • Fallidas: 3 (18.8%)
+   • Tiempo promedio de respuesta: 10.84s
+   • Puntuación promedio de calidad: 0.73/1.0
+
+📋 RESULTADOS POR CATEGORÍA:
+   • Banco Agrario:
+     - Tasa de éxito: 80.0% (4/5)
+     - Calidad promedio: 0.82/1.0
+   • Servicio Geológico:
+     - Tasa de éxito: 80.0% (4/5)
+     - Calidad promedio: 0.71/1.0
+   • Comparativa:
+     - Tasa de éxito: 75.0% (3/4)
+     - Calidad promedio: 0.61/1.0
+   • Desafío:
+     - Tasa de éxito: 100.0% (2/2)
+     - Calidad promedio: 0.77/1.0
+
+📁 ARCHIVOS UTILIZADOS EN LAS RESPUESTAS:
+   • 1. Contrato N° 12000216 firmadoBAC.pdf: 16 veces
+   • Contrato Servicio Geológico Colombiano.pdf: 13 veces
+
+💡 RECOMENDACIONES:
+   🤔 1 respuestas fueron vagas o incompletas
+      - Mejorar el prompt para ser más específico
+      - Aumentar el número de chunks recuperados
+
+✅ EVALUACIÓN COMPLETADA

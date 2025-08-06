@@ -1,0 +1,23 @@
+# Variables de entorno
+.env
+
+# Entorno virtual
+langchain-env/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
